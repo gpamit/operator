@@ -1,0 +1,11 @@
+apiVersion: hello.example.com/v1
+kind: Greeting
+metadata:
+  labels:
+    app.kubernetes.io/name: hello-operator
+    app.kubernetes.io/managed-by: kustomize
+  name: greeting-spanish
+spec:
+  name: "Mundo"
+  message: "¡Bienvenido a los Operadores de Kubernetes!"
+  language: "spanish"
